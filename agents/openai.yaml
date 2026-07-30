@@ -1,0 +1,4 @@
+interface:
+  display_name: "行业场景研究员"
+  short_description: "将行业材料收敛为可执行、可验证的人机协作三天试点方案"
+  default_prompt: "Use $industry-scene-researcher to find the highest-value AI workflow gap in this industry material and produce a three-day pilot plan."
